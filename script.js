@@ -1,0 +1,1 @@
+function convert() { var t = document.getElementById('text').value; var r = ''; for (var i = 0; i < t.length; i++) { var c = t.charCodeAt(i); if (c >= 65 && c <= 90) r += String.fromCharCode(((c - 65 + 13) % 26) + 65); else if (c >= 97 && c <= 122) r += String.fromCharCode(((c - 97 + 13) % 26) + 97); else r += t[i]; } document.getElementById('result').textContent = r; }
